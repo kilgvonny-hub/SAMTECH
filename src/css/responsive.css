@@ -1,0 +1,147 @@
+/* Animal Friends – Jungle Sing-Along Studio
+ * Responsive Layout & Mobile Navigation
+ */
+
+/* Mobile Bottom Navigation Bar (Default on handhelds) */
+nav.mobile-nav-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 64px;
+  background: #FFFFFF;
+  border-top: 1.5px solid rgba(0, 0, 0, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 0 4px;
+  padding-bottom: env(safe-area-inset-bottom);
+  z-index: 99;
+  box-shadow: 0 -3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.mobile-nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  height: 100%;
+  color: #546E7A;
+  text-decoration: none;
+  font-size: 10px;
+  font-weight: 800;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+  transition: color 0.15s;
+  padding: 4px 2px;
+}
+
+.mobile-nav-item .nav-icon {
+  font-size: 18px;
+  margin-bottom: 2px;
+  transition: transform 0.2s;
+}
+
+.mobile-nav-item.active {
+  color: var(--primary);
+}
+
+.mobile-nav-item.active .nav-icon {
+  transform: translateY(-2px) scale(1.1);
+}
+
+/* Desktop & Tablet Sidebar (Hidden on mobile phones) */
+aside.desktop-sidebar {
+  display: none;
+  width: 240px;
+  background: #FFFFFF;
+  border-right: 1.5px solid var(--border-light);
+  flex-direction: column;
+  padding: 20px 14px;
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  overflow-y: auto;
+}
+
+.desktop-nav-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 18px;
+}
+
+.desktop-nav-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  border-radius: var(--radius-md);
+  color: #455A64;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 800;
+  transition: all 0.2s;
+  cursor: pointer;
+}
+
+.desktop-nav-link:hover {
+  background: var(--surface-variant);
+  color: var(--primary-dark);
+}
+
+.desktop-nav-link.active {
+  background: var(--primary-light);
+  color: var(--primary-dark);
+}
+
+.desktop-nav-link .link-icon {
+  font-size: 18px;
+}
+
+/* Tablet & Desktop Breakpoints */
+@media (min-width: 768px) {
+  nav.mobile-nav-bar {
+    display: none;
+  }
+
+  aside.desktop-sidebar {
+    display: flex;
+  }
+
+  .main-content {
+    padding: 24px 24px 40px 24px;
+  }
+
+  header.website-header {
+    display: none; /* Sidebar handles brand and nav on desktop */
+  }
+
+  .hub-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .hero-card {
+    padding: 32px 28px;
+  }
+
+  .hero-heading {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-heading {
+    font-size: 20px;
+  }
+
+  .hub-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .card {
+    padding: 14px;
+  }
+}

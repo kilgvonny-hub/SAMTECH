@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <external-files-path name="my_videos" path="videos/" />
+    <cache-path name="cached_videos" path="videos/" />
+    <files-path name="studio_files" path="." />
+</paths>

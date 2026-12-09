@@ -1,0 +1,6 @@
+{
+  "name": "Animal Friends – Jungle Sing-Along Studio",
+  "description": "Professional AI-powered nursery rhyme video production studio and musical adventure for kids animation creators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

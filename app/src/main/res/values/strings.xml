@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Animal Friends – Jungle Sing-Along Studio</string>
+    <string name="welcome_title">Welcome to Animal Friends!</string>
+    <string name="welcome_subtitle">A Magical Jungle Musical Adventure 🦁🐘🐵🦒</string>
+    <string name="tab_rhyme">Musical Rhyme</string>
+    <string name="tab_friends">Meet Friends</string>
+    <string name="tab_music">Jungle Band</string>
+    <string name="tab_games">Play &amp; Learn</string>
+
+    <string name="animal_lion_name">Baby Lion Leo</string>
+    <string name="animal_lion_role">Lead Singer &amp; Jungle King</string>
+    <string name="animal_elephant_name">Baby Elephant Ellie</string>
+    <string name="animal_elephant_role">Horn Player &amp; Water Splasher</string>
+    <string name="animal_monkey_name">Baby Monkey Milo</string>
+    <string name="animal_monkey_role">Drummer &amp; Tree Acrobat</string>
+    <string name="animal_giraffe_name">Baby Giraffe Gigi</string>
+    <string name="animal_giraffe_role">Ukulele Star &amp; Tall Dancer</string>
+</resources>
